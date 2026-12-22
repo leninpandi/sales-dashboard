@@ -76,3 +76,6 @@ Lenin Pandi
 
 GitHub: https://github.com/leninpandi
 
+## Live Demo
+
+[Open My Dashboard](https://leninpandi-sales-dashboard.streamlit.app/)
